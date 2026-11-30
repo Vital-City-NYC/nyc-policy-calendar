@@ -1,16 +1,16 @@
 {
- "generated": "2026-11-29T18:21:39.035Z",
+ "generated": "2026-11-30T03:03:09.475Z",
  "window": {
-  "start": "2026-11-15",
-  "end": "2028-01-03"
+  "start": "2026-11-16",
+  "end": "2028-01-04"
  },
  "corpusSize": 282,
  "sources": [
   {
    "name": "Curated",
    "ok": true,
-   "count": 44,
-   "ms": 2,
+   "count": 43,
+   "ms": 3,
    "note": null
   },
   {
@@ -21,50 +21,34 @@
    "note": null
   },
   {
-   "name": "City Record",
-   "ok": true,
-   "count": 57,
-   "ms": 658,
-   "note": null
-  },
-  {
    "name": "City Council",
    "ok": true,
    "count": 89,
-   "ms": 867,
+   "ms": 918,
+   "note": null
+  },
+  {
+   "name": "City Record",
+   "ok": true,
+   "count": 57,
+   "ms": 1490,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 5644,
+   "ms": 8066,
    "note": "the Legislature is out of session"
   }
  ],
  "counts": {
-  "notable": 36,
   "major": 11,
   "routine": 145,
+  "notable": 35,
   "marquee": 1
  },
  "events": [
-  {
-   "date": "2026-11-15",
-   "time": null,
-   "title": "Citywide statement of needs",
-   "note": "Required by Charter section 204 each year by Nov. 15. It signals which city facilities the administration intends to open, close or expand — an early tell on siting fights to come.",
-   "strand": "cityhall",
-   "source": "Curated",
-   "sourceUrl": "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCcharter/0-0-0-1",
-   "significance": 48,
-   "why": [
-    "editorially judged"
-   ],
-   "approx": false,
-   "live": false,
-   "tier": "notable"
-  },
   {
    "date": "2026-11-16",
    "time": null,
