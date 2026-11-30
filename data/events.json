@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T03:03:09.475Z",
+ "generated": "2026-11-30T22:58:34.375Z",
  "window": {
   "start": "2026-11-16",
   "end": "2028-01-04"
@@ -10,41 +10,41 @@
    "name": "Curated",
    "ok": true,
    "count": 43,
-   "ms": 3,
+   "ms": 2,
    "note": null
   },
   {
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 7,
-   "note": null
-  },
-  {
-   "name": "City Council",
-   "ok": true,
-   "count": 89,
-   "ms": 918,
+   "ms": 6,
    "note": null
   },
   {
    "name": "City Record",
    "ok": true,
-   "count": 57,
-   "ms": 1490,
+   "count": 60,
+   "ms": 401,
+   "note": null
+  },
+  {
+   "name": "City Council",
+   "ok": true,
+   "count": 92,
+   "ms": 834,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 8066,
+   "ms": 4926,
    "note": "the Legislature is out of session"
   }
  ],
  "counts": {
   "major": 11,
-  "routine": 145,
+  "routine": 151,
   "notable": 35,
   "marquee": 1
  },
@@ -981,6 +981,23 @@
   },
   {
    "date": "2026-12-01",
+   "time": "11:30 AM",
+   "title": "Committee on Land Use",
+   "note": "VOTE* · 250 Broadway - 8th Floor - Hearing Room 3",
+   "strand": "hearings",
+   "source": "City Council",
+   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22882&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22882_A_Committee_on_Land_Use_26-12-01_Committee_Agenda.pdf",
+   "significance": 40,
+   "why": [
+    "high-salience committee",
+    "a vote is scheduled"
+   ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-01",
    "time": null,
    "title": "New York, 1860, by Joshua K. Leon",
    "note": "A month-by-month portrait of the city from John Brown's raid to Fort Sumter. Publisher gives the month only. (Columbia)",
@@ -1028,16 +1045,16 @@
   },
   {
    "date": "2026-12-01",
-   "time": "11:30 AM",
-   "title": "Committee on Land Use",
-   "note": "250 Broadway - 8th Floor - Hearing Room 3",
+   "time": "11:00 AM",
+   "title": "Subcommittee on Landmarks, Public Sitings, Resiliency and Dispositions",
+   "note": "VOTE* · 250 Broadway - 8th Floor - Hearing Room 3",
    "strand": "hearings",
    "source": "City Council",
-   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22882&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22882_A_Committee_on_Land_Use_26-12-01_Committee_Agenda.pdf",
-   "significance": 32,
+   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22883&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22883_A_Subcommittee_on_Landmarks%2C_Public_Sitings%2C_Resiliency_and_Dispositions_26-12-01_Committee_Agenda.pdf",
+   "significance": 30,
    "why": [
-    "high-salience committee"
+    "a vote is scheduled"
    ],
    "live": true,
    "tier": "routine"
@@ -1051,20 +1068,6 @@
    "source": "City Council",
    "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22831&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
    "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22831_A_Committee_on_Small_Business_26-12-01_Committee_Agenda.pdf",
-   "significance": 22,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "11:00 AM",
-   "title": "Subcommittee on Landmarks, Public Sitings, Resiliency and Dispositions",
-   "note": "250 Broadway - 8th Floor - Hearing Room 3",
-   "strand": "hearings",
-   "source": "City Council",
-   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22883&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22883_A_Subcommittee_on_Landmarks%2C_Public_Sitings%2C_Resiliency_and_Dispositions_26-12-01_Committee_Agenda.pdf",
    "significance": 22,
    "why": [],
    "live": true,
@@ -1155,6 +1158,22 @@
    "significance": 32,
    "why": [
     "high-salience committee"
+   ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "12:00 PM",
+   "title": "Committee on Consumer and Worker Protection",
+   "note": "VOTE* · 250 Broadway - 8th Floor - Hearing Room 2",
+   "strand": "hearings",
+   "source": "City Council",
+   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22912&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22912_A_Committee_on_Consumer_and_Worker_Protection_26-12-02_Committee_Agenda.pdf",
+   "significance": 30,
+   "why": [
+    "a vote is scheduled"
    ],
    "live": true,
    "tier": "routine"
@@ -1281,6 +1300,23 @@
   },
   {
    "date": "2026-12-03",
+   "time": "11:00 AM",
+   "title": "Committee on Transportation and Infrastructure",
+   "note": "VOTE* · 250 Broadway - 8th Floor - Hearing Room 2",
+   "strand": "hearings",
+   "source": "City Council",
+   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22911&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22911_A_Committee_on_Transportation_and_Infrastructure_26-12-03_Committee_Agenda.pdf",
+   "significance": 40,
+   "why": [
+    "high-salience committee",
+    "a vote is scheduled"
+   ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-03",
    "time": null,
    "title": "NYCHA Audit and Finance Committee Meeting.",
    "note": "Housing Authority",
@@ -1350,6 +1386,19 @@
    "tier": "routine"
   },
   {
+   "date": "2026-12-03",
+   "time": null,
+   "title": "Queens Borough President's Land Use Public Hearing",
+   "note": "Borough President - Queens · 120-55 Queens Boulevard",
+   "strand": "hearings",
+   "source": "Borough President - Queens",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
    "date": "2026-12-04",
    "time": null,
    "title": "Department of Citywide Administrative Services (868) - Urban Fellows",
@@ -1369,6 +1418,19 @@
    "note": "Transportation · 255 Greenwich Street",
    "strand": "hearings",
    "source": "Transportation",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-07",
+   "time": null,
+   "title": "Bronx Borough President Public Hearing Notice \u001a C 270008 ZMX \u001a 1701 Boone Avenue Rezoning",
+   "note": "Borough President - Bronx",
+   "strand": "hearings",
+   "source": "Borough President - Bronx",
    "sourceUrl": "https://a856-cityrecord.nyc.gov/",
    "significance": 20,
    "why": [],
@@ -1919,7 +1981,7 @@
   },
   {
    "date": "2026-12-14",
-   "time": "1:00 PM",
+   "time": "10:00 AM",
    "title": "Committee on Education",
    "note": "250 Broadway - 8th Floor - Hearing Room 2",
    "strand": "hearings",
@@ -2181,8 +2243,24 @@
   {
    "date": "2026-12-16",
    "time": "10:00 AM",
+   "title": "Committee on Criminal Justice",
+   "note": "250 Broadway - 8th Floor - Hearing Room 3",
+   "strand": "hearings",
+   "source": "City Council",
+   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22844&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22844_A_Committee_on_Criminal_Justice_26-12-16_Committee_Agenda.pdf",
+   "significance": 32,
+   "why": [
+    "high-salience committee"
+   ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "10:00 AM",
    "title": "Committee on Contracts",
-   "note": "250 Broadway - 8th Floor - Hearing Room 2",
+   "note": "250 Broadway - 8th Floor - Hearing Room 1",
    "strand": "hearings",
    "source": "City Council",
    "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22896&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
@@ -2202,6 +2280,19 @@
    "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22863&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
    "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22863_A_Committee_on_Economic_Development_26-12-16_Committee_Agenda.pdf",
    "significance": 22,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-16",
+   "time": null,
+   "title": "IBO Advisory Committee Meeting",
+   "note": "Independent Budget Office",
+   "strand": "hearings",
+   "source": "Independent Budget Office",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
    "why": [],
    "live": true,
    "tier": "routine"
