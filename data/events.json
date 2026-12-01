@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-30T22:58:34.375Z",
+ "generated": "2026-12-01T10:18:22.352Z",
  "window": {
-  "start": "2026-11-16",
-  "end": "2028-01-04"
+  "start": "2026-11-17",
+  "end": "2028-01-05"
  },
  "corpusSize": 282,
  "sources": [
@@ -16,115 +16,39 @@
   {
    "name": "Anniversaries",
    "ok": true,
-   "count": 3,
-   "ms": 6,
-   "note": null
-  },
-  {
-   "name": "City Record",
-   "ok": true,
-   "count": 60,
-   "ms": 401,
+   "count": 2,
+   "ms": 8,
    "note": null
   },
   {
    "name": "City Council",
    "ok": true,
-   "count": 92,
-   "ms": 834,
+   "count": 90,
+   "ms": 940,
+   "note": null
+  },
+  {
+   "name": "City Record",
+   "ok": true,
+   "count": 58,
+   "ms": 2709,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 4926,
+   "ms": 5484,
    "note": "the Legislature is out of session"
   }
  ],
  "counts": {
-  "major": 11,
-  "routine": 151,
+  "routine": 147,
   "notable": 35,
-  "marquee": 1
+  "marquee": 1,
+  "major": 10
  },
  "events": [
-  {
-   "date": "2026-11-16",
-   "time": null,
-   "title": "The fall of Fort Washington — 250th anniversary",
-   "note": "British and Hessian forces captured Fort Washington, the last American stronghold on Manhattan, on November 16, 1776.",
-   "strand": "anniversary",
-   "source": "New York, in Time",
-   "sourceUrl": "https://www.battlefields.org/learn/revolutionary-war/battles/fort-washington",
-   "significance": 70,
-   "importance": 2,
-   "why": [
-    "250th anniversary"
-   ],
-   "historyYear": 1776,
-   "anniversaryYears": 250,
-   "live": true,
-   "tier": "major"
-  },
-  {
-   "date": "2026-11-16",
-   "time": "1:00 PM",
-   "title": "Committee on Aging",
-   "note": "Jointly with the Committee on General Welfare · 250 Broadway - 8th Floor - Hearing Room 1",
-   "strand": "hearings",
-   "source": "City Council",
-   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22821&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/11/22821_A_Committee_on_Aging_26-11-16_Committee_Agenda.pdf",
-   "significance": 28,
-   "why": [
-    "joint committee hearing"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-16",
-   "time": "1:00 PM",
-   "title": "Committee on General Welfare",
-   "note": "Jointly with the Committee on Aging. · 250 Broadway - 8th Floor - Hearing Room 1",
-   "strand": "hearings",
-   "source": "City Council",
-   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22822&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/11/22822_A_Committee_on_General_Welfare_26-11-16_Committee_Agenda.pdf",
-   "significance": 28,
-   "why": [
-    "joint committee hearing"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-16",
-   "time": null,
-   "title": "Design Commission Meeting Agenda, Monday, November 16, 2026",
-   "note": "Public Design Commission",
-   "strand": "hearings",
-   "source": "Public Design Commission",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-16",
-   "time": null,
-   "title": "Proposed Rule - Amendment of Rules relating to Natural Gas Alarms",
-   "note": "Buildings",
-   "strand": "hearings",
-   "source": "Buildings",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-11-17",
    "time": "11:00 AM",
