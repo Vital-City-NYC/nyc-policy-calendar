@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-01T10:18:22.352Z",
+ "generated": "2026-12-02T07:21:23.040Z",
  "window": {
-  "start": "2026-11-17",
-  "end": "2028-01-05"
+  "start": "2026-11-18",
+  "end": "2028-01-06"
  },
  "corpusSize": 282,
  "sources": [
@@ -17,203 +17,38 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 2,
-   "ms": 8,
-   "note": null
-  },
-  {
-   "name": "City Council",
-   "ok": true,
-   "count": 90,
-   "ms": 940,
-   "note": null
-  },
-  {
-   "name": "City Record",
-   "ok": true,
-   "count": 58,
-   "ms": 2709,
+   "ms": 5,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 5484,
+   "ms": 824,
    "note": "the Legislature is out of session"
+  },
+  {
+   "name": "City Council",
+   "ok": true,
+   "count": 89,
+   "ms": 1500,
+   "note": null
+  },
+  {
+   "name": "City Record",
+   "ok": true,
+   "count": 58,
+   "ms": 12331,
+   "note": null
   }
  ],
  "counts": {
-  "routine": 147,
-  "notable": 35,
+  "routine": 145,
+  "notable": 36,
   "marquee": 1,
   "major": 10
  },
  "events": [
-  {
-   "date": "2026-11-17",
-   "time": "11:00 AM",
-   "title": "Committee on Finance",
-   "note": "Jointly with the Committee on Housing and Buildings. · 250 Broadway - 8th Floor - Hearing Room 2",
-   "strand": "hearings",
-   "source": "City Council",
-   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22823&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/11/22823_A_Committee_on_Finance_26-11-17_Committee_Agenda.pdf",
-   "significance": 44,
-   "why": [
-    "high-salience committee",
-    "finance committee",
-    "joint committee hearing"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-17",
-   "time": "11:00 AM",
-   "title": "Committee on Housing and Buildings",
-   "note": "Jointly with the Committee on Finance · 250 Broadway - 8th Floor - Hearing Room 2",
-   "strand": "hearings",
-   "source": "City Council",
-   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22820&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/11/22820_A_Committee_on_Housing_and_Buildings_26-11-17_Committee_Agenda.pdf",
-   "significance": 38,
-   "why": [
-    "high-salience committee",
-    "joint committee hearing"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-17",
-   "time": null,
-   "title": "Board of Correction Public Meeting",
-   "note": "Board of Correction · 125 Worth Street",
-   "strand": "hearings",
-   "source": "Board of Correction",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 36,
-   "why": [
-    "Board of Correction sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-17",
-   "time": null,
-   "title": "Advisory Report for October 2026",
-   "note": "Landmarks Preservation Commission",
-   "strand": "hearings",
-   "source": "Landmarks Preservation Commission",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 34,
-   "why": [
-    "Landmarks Preservation Commission sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-17",
-   "time": null,
-   "title": "Binding Report for October 2026",
-   "note": "Landmarks Preservation Commission",
-   "strand": "hearings",
-   "source": "Landmarks Preservation Commission",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 34,
-   "why": [
-    "Landmarks Preservation Commission sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-17",
-   "time": null,
-   "title": "Correction: November 17, 2026, Public Hearing Agenda",
-   "note": "Landmarks Preservation Commission · 253 Broadway",
-   "strand": "hearings",
-   "source": "Landmarks Preservation Commission",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 34,
-   "why": [
-    "Landmarks Preservation Commission sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-17",
-   "time": null,
-   "title": "The Landmarks Preservation Commission is proposing to amend the various rules relating to staff approval for work on designated properties.",
-   "note": "Landmarks Preservation Commission · 253 Broadway",
-   "strand": "hearings",
-   "source": "Landmarks Preservation Commission",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 34,
-   "why": [
-    "Landmarks Preservation Commission sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-17",
-   "time": "1:00 PM",
-   "title": "Committee on Higher Education",
-   "note": "250 Broadway - 8th Floor - Hearing Room 1",
-   "strand": "hearings",
-   "source": "City Council",
-   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22790&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/11/22790_A_Committee_on_Higher_Education_26-11-17_Committee_Agenda.pdf",
-   "significance": 32,
-   "why": [
-    "high-salience committee"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-17",
-   "time": null,
-   "title": "Department of City Planning Proposed Street Number Rulemaking",
-   "note": "City Planning · 120 Broadway",
-   "strand": "hearings",
-   "source": "City Planning",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-17",
-   "time": null,
-   "title": "New York City Indirect Source Rule 'WISER' Program",
-   "note": "Environmental Protection",
-   "strand": "hearings",
-   "source": "Environmental Protection",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-17",
-   "time": null,
-   "title": "RICHMOND VALLEY ROAD",
-   "note": "Supreme Court · 360 Adams Street",
-   "strand": "hearings",
-   "source": "Supreme Court",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-11-18",
    "time": null,
@@ -1256,9 +1091,9 @@
   },
   {
    "date": "2026-12-03",
-   "time": "10:30 AM",
+   "time": "11:00 AM",
    "title": "Committee on Women and Gender Equity",
-   "note": "VOTE* · 250 Broadway - 8th Floor - Hearing Room 1",
+   "note": "VOTE* · 250 Broadway - 8th Floor - Hearing Room 3",
    "strand": "hearings",
    "source": "City Council",
    "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22913&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
@@ -1266,6 +1101,21 @@
    "significance": 30,
    "why": [
     "a vote is scheduled"
+   ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-03",
+   "time": null,
+   "title": "NYC BOARD OF HEALTH MEETING ANNOUNCEMENT",
+   "note": "Health and Mental Hygiene · 42-09 28th Street",
+   "strand": "hearings",
+   "source": "Health and Mental Hygiene",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 28,
+   "why": [
+    "Health and Mental Hygiene sets policy the public feels directly"
    ],
    "live": true,
    "tier": "routine"
@@ -1416,6 +1266,32 @@
    "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22837&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
    "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22837_A_Subcommittee_on_Zoning_and_Franchises_26-12-08_Committee_Agenda.pdf",
    "significance": 22,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-08",
+   "time": null,
+   "title": "Bronx Borough President Public Hearing Notice \u001a C 260173 ZMX \u001a Fordham Landing South Rezoning",
+   "note": "Borough President - Bronx",
+   "strand": "hearings",
+   "source": "Borough President - Bronx",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-08",
+   "time": null,
+   "title": "BUSINESS INTEGRITY COMMISSION MEETING",
+   "note": "Business Integrity Commission · 100 Church Street",
+   "strand": "hearings",
+   "source": "Business Integrity Commission",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
    "why": [],
    "live": true,
    "tier": "routine"
@@ -2049,6 +1925,21 @@
   {
    "date": "2026-12-15",
    "time": null,
+   "title": "December 15, 2026, Public Hearing Agenda",
+   "note": "Landmarks Preservation Commission · 253 Broadway",
+   "strand": "hearings",
+   "source": "Landmarks Preservation Commission",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 34,
+   "why": [
+    "Landmarks Preservation Commission sets policy the public feels directly"
+   ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-15",
+   "time": null,
    "title": "The Accidental Gentrifier, by Terry Shook",
    "note": "A veteran architect-planner on 50 years of revitalization projects that displaced the people they were meant to help. Date from a trade listing; the publisher gives December only. (BenBella)",
    "strand": "books",
@@ -2138,6 +2029,20 @@
   },
   {
    "date": "2026-12-15",
+   "time": "10:00 AM",
+   "title": "Committee on Technology",
+   "note": "250 Broadway - 8th Floor - Hearing Room 2",
+   "strand": "hearings",
+   "source": "City Council",
+   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22921&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22921_A_Committee_on_Technology_26-12-15_Committee_Agenda.pdf",
+   "significance": 22,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-15",
    "time": "11:00 AM",
    "title": "Subcommittee on Landmarks, Public Sitings, Resiliency and Dispositions",
    "note": "250 Broadway - 8th Floor - Hearing Room 3",
@@ -2161,6 +2066,21 @@
    "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22885_A_Subcommittee_on_Zoning_and_Franchises_26-12-15_Committee_Agenda.pdf",
    "significance": 22,
    "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-16",
+   "time": null,
+   "title": "City Planning Commission Public Hearing Ad",
+   "note": "City Planning Commission · 120 Broadway",
+   "strand": "hearings",
+   "source": "City Planning Commission",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 38,
+   "why": [
+    "City Planning Commission sets policy the public feels directly"
+   ],
    "live": true,
    "tier": "routine"
   },
@@ -2249,6 +2169,37 @@
    ],
    "live": true,
    "tier": "notable"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "11:00 AM",
+   "title": "Committee on Finance",
+   "note": "VOTE* · 250 Broadway - 8th Floor - Hearing Room 1",
+   "strand": "hearings",
+   "source": "City Council",
+   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22918&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22918_A_Committee_on_Finance_26-12-17_Committee_Agenda.pdf",
+   "significance": 46,
+   "why": [
+    "high-salience committee",
+    "finance committee",
+    "a vote is scheduled"
+   ],
+   "live": true,
+   "tier": "notable"
+  },
+  {
+   "date": "2026-12-17",
+   "time": null,
+   "title": "DINING OUT NYC PUBLIC HEARINGS",
+   "note": "Transportation",
+   "strand": "hearings",
+   "source": "Transportation",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
   },
   {
    "date": "2026-12-18",
@@ -2418,6 +2369,19 @@
    ],
    "approx": true,
    "live": false,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-05",
+   "time": null,
+   "title": "DSNY Proposed Rule Relating to Commercial Organics",
+   "note": "Sanitation",
+   "strand": "hearings",
+   "source": "Sanitation",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
    "tier": "routine"
   },
   {
@@ -2956,6 +2920,19 @@
    "approx": false,
    "live": false,
    "tier": "notable"
+  },
+  {
+   "date": "2027-12-08",
+   "time": null,
+   "title": "CITY OF NEW YORK AUDIT COMMITTEE MEETING",
+   "note": "Comptroller · 1 Centre Street",
+   "strand": "hearings",
+   "source": "Comptroller",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
   },
   {
    "date": "2028-01-01",
