@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T07:21:23.040Z",
+ "generated": "2026-12-02T17:08:34.841Z",
  "window": {
   "start": "2026-11-18",
   "end": "2028-01-06"
@@ -10,40 +10,40 @@
    "name": "Curated",
    "ok": true,
    "count": 43,
-   "ms": 2,
+   "ms": 3,
    "note": null
   },
   {
    "name": "Anniversaries",
    "ok": true,
    "count": 2,
-   "ms": 5,
+   "ms": 9,
+   "note": null
+  },
+  {
+   "name": "City Record",
+   "ok": true,
+   "count": 63,
+   "ms": 838,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 824,
+   "ms": 929,
    "note": "the Legislature is out of session"
   },
   {
    "name": "City Council",
    "ok": true,
    "count": 89,
-   "ms": 1500,
-   "note": null
-  },
-  {
-   "name": "City Record",
-   "ok": true,
-   "count": 58,
-   "ms": 12331,
+   "ms": 1339,
    "note": null
   }
  ],
  "counts": {
-  "routine": 145,
+  "routine": 150,
   "notable": 36,
   "marquee": 1,
   "major": 10
@@ -1327,6 +1327,21 @@
   },
   {
    "date": "2026-12-09",
+   "time": null,
+   "title": "Brooklyn Borough President ULURP Hearing",
+   "note": "Borough President - Brooklyn · 209 Joralemon Street",
+   "strand": "hearings",
+   "source": "Borough President - Brooklyn",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 28,
+   "why": [
+    "subject matter of broad public interest"
+   ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-09",
    "time": "1:00 PM",
    "title": "Committee on Small Business",
    "note": "Jointly with the Committee on Veterans · 250 Broadway - 8th Floor - Hearing Room 2",
@@ -1593,6 +1608,32 @@
    "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
    "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22827_A_Committee_on_Consumer_and_Worker_Protection_26-12-10_Committee_Agenda.pdf",
    "significance": 22,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-10",
+   "time": null,
+   "title": "BERS AUDIT COMMITTEE MEETING",
+   "note": "Board of Education Retirement System · 55 Water Street",
+   "strand": "hearings",
+   "source": "Board of Education Retirement System",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-10",
+   "time": null,
+   "title": "Board of Education Retirement System",
+   "note": "Board of Education Retirement System · 55 Water Street",
+   "strand": "hearings",
+   "source": "Board of Education Retirement System",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
    "why": [],
    "live": true,
    "tier": "routine"
@@ -2372,12 +2413,38 @@
    "tier": "routine"
   },
   {
+   "date": "2027-01-04",
+   "time": null,
+   "title": "Asbestos Variance Rule",
+   "note": "Environmental Protection",
+   "strand": "hearings",
+   "source": "Environmental Protection",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
    "date": "2027-01-05",
    "time": null,
    "title": "DSNY Proposed Rule Relating to Commercial Organics",
    "note": "Sanitation",
    "strand": "hearings",
    "source": "Sanitation",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-05",
+   "time": null,
+   "title": "Proposed Rule - Establishment of Temporary Residence Program for Eligible Basement or Cellar Residences",
+   "note": "Buildings",
+   "strand": "hearings",
+   "source": "Buildings",
    "sourceUrl": "https://a856-cityrecord.nyc.gov/",
    "significance": 20,
    "why": [],
