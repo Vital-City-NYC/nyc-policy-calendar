@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T12:07:08.091Z",
+ "generated": "2026-12-03T21:15:56.966Z",
  "window": {
   "start": "2026-11-19",
   "end": "2028-01-07"
@@ -24,27 +24,27 @@
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 181,
+   "ms": 729,
    "note": "the Legislature is out of session"
-  },
-  {
-   "name": "City Council",
-   "ok": true,
-   "count": 89,
-   "ms": 802,
-   "note": null
   },
   {
    "name": "City Record",
    "ok": true,
-   "count": 56,
-   "ms": 6070,
+   "count": 57,
+   "ms": 869,
+   "note": null
+  },
+  {
+   "name": "City Council",
+   "ok": true,
+   "count": 92,
+   "ms": 1137,
    "note": null
   }
  ],
  "counts": {
   "notable": 36,
-  "routine": 143,
+  "routine": 147,
   "marquee": 1,
   "major": 10
  },
@@ -904,8 +904,8 @@
    "note": "Council Chambers - City Hall",
    "strand": "hearings",
    "source": "City Council",
-   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22546&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22546_A_City_Council_26-12-03_Committee_Agenda.pdf",
+   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22920&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22920_A_City_Council_26-12-03_Council_Agenda.pdf",
    "significance": 50,
    "why": [
     "stated meeting of the full Council"
@@ -2032,6 +2032,21 @@
   },
   {
    "date": "2026-12-16",
+   "time": null,
+   "title": "New York City Housing Authority Board Meeting",
+   "note": "Housing Authority",
+   "strand": "hearings",
+   "source": "Housing Authority",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 34,
+   "why": [
+    "Housing Authority sets policy the public feels directly"
+   ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-16",
    "time": "10:00 AM",
    "title": "Committee on Criminal Justice",
    "note": "250 Broadway - 8th Floor - Hearing Room 3",
@@ -2070,19 +2085,6 @@
    "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22863&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
    "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22863_A_Committee_on_Economic_Development_26-12-16_Committee_Agenda.pdf",
    "significance": 22,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-16",
-   "time": null,
-   "title": "IBO Advisory Committee Meeting",
-   "note": "Independent Budget Office",
-   "strand": "hearings",
-   "source": "Independent Budget Office",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
    "why": [],
    "live": true,
    "tier": "routine"
@@ -2141,6 +2143,19 @@
    "note": "Transportation",
    "strand": "hearings",
    "source": "Transportation",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-17",
+   "time": null,
+   "title": "Teachers\u001a Retirement System of the City of New York Monthly Board Meeting",
+   "note": "Teachers' Retirement System · 55 Water Street",
+   "strand": "hearings",
+   "source": "Teachers' Retirement System",
    "sourceUrl": "https://a856-cityrecord.nyc.gov/",
    "significance": 20,
    "why": [],
@@ -2434,6 +2449,34 @@
    "tier": "routine"
   },
   {
+   "date": "2027-01-12",
+   "time": "10:00 AM",
+   "title": "Subcommittee on Landmarks, Public Sitings, Resiliency and Dispositions",
+   "note": "250 Broadway - 8th Floor - Hearing Room 3",
+   "strand": "hearings",
+   "source": "City Council",
+   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22928&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2027/1/22928_A_Subcommittee_on_Landmarks%2C_Public_Sitings%2C_Resiliency_and_Dispositions_27-01-12_Committee_Agenda.pdf",
+   "significance": 22,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "11:00 AM",
+   "title": "Subcommittee on Zoning and Franchises",
+   "note": "250 Broadway - 8th Floor - Hearing Room 3",
+   "strand": "hearings",
+   "source": "City Council",
+   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22927&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2027/1/22927_A_Subcommittee_on_Zoning_and_Franchises_27-01-12_Committee_Agenda.pdf",
+   "significance": 22,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
    "date": "2027-01-16",
    "time": null,
    "title": "Preliminary budget for fiscal 2028",
@@ -2510,6 +2553,20 @@
    "why": [
     "high-salience committee"
    ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-20",
+   "time": "11:00 AM",
+   "title": "Subcommittee on Landmarks, Public Sitings, Resiliency and Dispositions",
+   "note": "250 Broadway - 8th Floor - Hearing Room 3",
+   "strand": "hearings",
+   "source": "City Council",
+   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22916&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2027/1/22916_A_Subcommittee_on_Landmarks%2C_Public_Sitings%2C_Resiliency_and_Dispositions_27-01-20_Committee_Agenda.pdf",
+   "significance": 22,
+   "why": [],
    "live": true,
    "tier": "routine"
   },
