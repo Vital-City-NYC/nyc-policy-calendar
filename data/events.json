@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:52:18.043Z",
+ "generated": "2026-12-04T18:30:15.044Z",
  "window": {
   "start": "2026-11-20",
   "end": "2028-01-08"
@@ -10,41 +10,41 @@
    "name": "Curated",
    "ok": true,
    "count": 43,
-   "ms": 2,
+   "ms": 1,
    "note": null
   },
   {
    "name": "Anniversaries",
    "ok": true,
    "count": 2,
-   "ms": 8,
-   "note": null
-  },
-  {
-   "name": "City Record",
-   "ok": true,
-   "count": 52,
-   "ms": 530,
+   "ms": 6,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 650,
+   "ms": 101,
    "note": "the Legislature is out of session"
   },
   {
    "name": "City Council",
    "ok": true,
    "count": 81,
-   "ms": 1292,
+   "ms": 787,
+   "note": null
+  },
+  {
+   "name": "City Record",
+   "ok": true,
+   "count": 55,
+   "ms": 1703,
    "note": null
   }
  ],
  "counts": {
   "notable": 34,
-  "routine": 133,
+  "routine": 136,
   "marquee": 1,
   "major": 10
  },
@@ -1150,9 +1150,9 @@
   },
   {
    "date": "2026-12-10",
-   "time": "10:00 AM",
+   "time": "11:00 AM",
    "title": "Committee on Children and Youth",
-   "note": "Jointly with the Committee on Civil Service and Labor and the Committee on Workforce Development. · 250 Broadway - 8th Floor - Hearing Room 2",
+   "note": "Jointly with the Committee on Civil Service and Labor and the Committee on Workforce Development. · 250 Broadway - 8th Floor - Hearing Room 3",
    "strand": "hearings",
    "source": "City Council",
    "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22865&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
@@ -1166,9 +1166,9 @@
   },
   {
    "date": "2026-12-10",
-   "time": "10:00 AM",
+   "time": "11:00 AM",
    "title": "Committee on Civil Service and Labor",
-   "note": "Jointly with the Committee on Children and Youth and the Committee on Workforce Development · 250 Broadway - 8th Floor - Hearing Room 2",
+   "note": "Jointly with the Committee on Children and Youth and the Committee on Workforce Development · 250 Broadway - 8th Floor - Hearing Room 3",
    "strand": "hearings",
    "source": "City Council",
    "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22866&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
@@ -1214,9 +1214,9 @@
   },
   {
    "date": "2026-12-10",
-   "time": "10:00 AM",
+   "time": "11:00 AM",
    "title": "Committee on Workforce Development",
-   "note": "Jointly with the Committee on Children and Youth and the Committee on Civil Service and Labor · 250 Broadway - 8th Floor - Hearing Room 2",
+   "note": "Jointly with the Committee on Children and Youth and the Committee on Civil Service and Labor · 250 Broadway - 8th Floor - Hearing Room 3",
    "strand": "hearings",
    "source": "City Council",
    "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22867&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
@@ -1315,6 +1315,19 @@
    "note": "Procurement Policy Board · 255 Greenwich Street",
    "strand": "hearings",
    "source": "Procurement Policy Board",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-10",
+   "time": null,
+   "title": "Public Hearing Notice - 1900 Shore Parkway",
+   "note": "Community Boards · 1740 84th Street",
+   "strand": "hearings",
+   "source": "Community Boards",
    "sourceUrl": "https://a856-cityrecord.nyc.gov/",
    "significance": 20,
    "why": [],
@@ -1769,6 +1782,19 @@
    "tier": "routine"
   },
   {
+   "date": "2026-12-15",
+   "time": null,
+   "title": "CUNY Public Hearing",
+   "note": "City University",
+   "strand": "hearings",
+   "source": "City University",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
    "date": "2026-12-16",
    "time": null,
    "title": "City Planning Commission Public Hearing Ad",
@@ -1951,6 +1977,19 @@
    "note": "Sanitation",
    "strand": "hearings",
    "source": "Sanitation",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-24",
+   "time": null,
+   "title": "DINING OUT NYC PUBLIC HEARINGS",
+   "note": "Transportation",
+   "strand": "hearings",
+   "source": "Transportation",
    "sourceUrl": "https://a856-cityrecord.nyc.gov/",
    "significance": 20,
    "why": [],
