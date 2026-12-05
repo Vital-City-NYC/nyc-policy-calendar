@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T03:14:28.801Z",
+ "generated": "2026-12-05T18:29:42.739Z",
  "window": {
   "start": "2026-11-21",
   "end": "2028-01-09"
@@ -10,35 +10,35 @@
    "name": "Curated",
    "ok": true,
    "count": 43,
-   "ms": 1,
+   "ms": 3,
    "note": null
   },
   {
    "name": "Anniversaries",
    "ok": true,
    "count": 2,
-   "ms": 5,
+   "ms": 6,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 586,
+   "ms": 701,
    "note": "the Legislature is out of session"
   },
   {
    "name": "City Council",
    "ok": true,
    "count": 77,
-   "ms": 1131,
+   "ms": 955,
    "note": null
   },
   {
    "name": "City Record",
    "ok": true,
    "count": 54,
-   "ms": 6261,
+   "ms": 7515,
    "note": null
   }
  ],
