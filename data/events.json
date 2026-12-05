@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-04T18:30:15.044Z",
+ "generated": "2026-12-05T03:14:28.801Z",
  "window": {
-  "start": "2026-11-20",
-  "end": "2028-01-08"
+  "start": "2026-11-21",
+  "end": "2028-01-09"
  },
  "corpusSize": 282,
  "sources": [
@@ -17,135 +17,38 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 2,
-   "ms": 6,
+   "ms": 5,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 101,
+   "ms": 586,
    "note": "the Legislature is out of session"
   },
   {
    "name": "City Council",
    "ok": true,
-   "count": 81,
-   "ms": 787,
+   "count": 77,
+   "ms": 1131,
    "note": null
   },
   {
    "name": "City Record",
    "ok": true,
-   "count": 55,
-   "ms": 1703,
+   "count": 54,
+   "ms": 6261,
    "note": null
   }
  ],
  "counts": {
-  "notable": 34,
-  "routine": 136,
+  "routine": 132,
   "marquee": 1,
+  "notable": 33,
   "major": 10
  },
  "events": [
-  {
-   "date": "2026-11-20",
-   "time": "10:00 AM",
-   "title": "Committee on Oversight and Investigations",
-   "note": "Jointly with the Committee on Consumer and Worker Protection. · 250 Broadway - 8th Floor - Hearing Room 2",
-   "strand": "hearings",
-   "source": "City Council",
-   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22852&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/11/22852_A_Committee_on_Oversight_and_Investigations_26-11-20_Committee_Agenda.pdf",
-   "significance": 46,
-   "why": [
-    "high-salience committee",
-    "joint committee hearing",
-    "subject matter of broad public interest"
-   ],
-   "live": true,
-   "tier": "notable"
-  },
-  {
-   "date": "2026-11-20",
-   "time": "9:30 AM",
-   "title": "Committee on Housing and Buildings",
-   "note": "Jointly with the Committee on Fire and Emergency Management · Council Chambers - City Hall",
-   "strand": "hearings",
-   "source": "City Council",
-   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22859&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/11/22859_A_Committee_on_Housing_and_Buildings_26-11-20_Committee_Agenda.pdf",
-   "significance": 38,
-   "why": [
-    "high-salience committee",
-    "joint committee hearing"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-20",
-   "time": "10:00 AM",
-   "title": "Committee on Consumer and Worker Protection",
-   "note": "Jointly with the Committee on Oversight and Investigations · 250 Broadway - 8th Floor - Hearing Room 2",
-   "strand": "hearings",
-   "source": "City Council",
-   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22853&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/11/22853_A_Committee_on_Consumer_and_Worker_Protection_26-11-20_Committee_Agenda.pdf",
-   "significance": 36,
-   "why": [
-    "joint committee hearing",
-    "subject matter of broad public interest"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-20",
-   "time": "10:00 AM",
-   "title": "Committee on Immigration",
-   "note": "250 Broadway - 8th Floor - Hearing Room 1",
-   "strand": "hearings",
-   "source": "City Council",
-   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22819&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/11/22819_A_Committee_on_Immigration_26-11-20_Committee_Agenda.pdf",
-   "significance": 32,
-   "why": [
-    "high-salience committee"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-20",
-   "time": "9:30 AM",
-   "title": "Committee on Fire and Emergency Management",
-   "note": "Jointly with the Committee on Housing and Buildings. · Council Chambers - City Hall",
-   "strand": "hearings",
-   "source": "City Council",
-   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22858&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/11/22858_A_Committee_on_Fire_and_Emergency_Management_26-11-20_Committee_Agenda.pdf",
-   "significance": 28,
-   "why": [
-    "joint committee hearing"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-20",
-   "time": null,
-   "title": "DSNY Proposed Rule Expanding Containerization Program",
-   "note": "Sanitation",
-   "strand": "hearings",
-   "source": "Sanitation",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-11-23",
    "time": "10:00 AM",
@@ -1354,7 +1257,7 @@
    "date": "2026-12-11",
    "time": "10:00 AM",
    "title": "Committee on Health",
-   "note": "Jointly with the Committee on Hospitals. · 250 Broadway - 8th Floor - Hearing Room 3",
+   "note": "Jointly with the Committee on Hospitals and the Committee on Technology. · 250 Broadway - 8th Floor - Hearing Room 3",
    "strand": "hearings",
    "source": "City Council",
    "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22855&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
@@ -1371,11 +1274,27 @@
    "date": "2026-12-11",
    "time": "10:00 AM",
    "title": "Committee on Hospitals",
-   "note": "Jointly with the Committee on Health · 250 Broadway - 8th Floor - Hearing Room 3",
+   "note": "Jointly with the Committee on Health and the Committee on Technology · 250 Broadway - 8th Floor - Hearing Room 3",
    "strand": "hearings",
    "source": "City Council",
    "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22856&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
    "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22856_A_Committee_on_Hospitals_26-12-11_Committee_Agenda.pdf",
+   "significance": 28,
+   "why": [
+    "joint committee hearing"
+   ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "10:00 AM",
+   "title": "Committee on Technology",
+   "note": "Jointly with the Committee on Health and the Committee on Hospitals · 250 Broadway - 8th Floor - Hearing Room 3",
+   "strand": "hearings",
+   "source": "City Council",
+   "sourceUrl": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22929&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+   "agendaUrl": "https://nyc.legistar1.com/nyc/meetings/2026/12/22929_A_Committee_on_Technology_26-12-11_Committee_Agenda.pdf",
    "significance": 28,
    "why": [
     "joint committee hearing"
