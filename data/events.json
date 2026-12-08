@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T23:26:16.198Z",
+ "generated": "2026-12-08T21:37:20.266Z",
  "window": {
-  "start": "2026-11-23",
-  "end": "2028-01-11"
+  "start": "2026-11-24",
+  "end": "2028-01-12"
  },
  "corpusSize": 282,
  "sources": [
@@ -17,7 +17,7 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 2,
-   "ms": 7,
+   "ms": 8,
    "note": null
   },
   {
@@ -30,50 +30,24 @@
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 766,
+   "ms": 327,
    "note": "the Legislature is out of session"
   },
   {
    "name": "City Record",
    "ok": true,
-   "count": 54,
-   "ms": 8447,
+   "count": 52,
+   "ms": 2081,
    "note": null
   }
  ],
  "counts": {
-  "routine": 66,
+  "routine": 64,
   "marquee": 1,
   "notable": 22,
   "major": 10
  },
  "events": [
-  {
-   "date": "2026-11-23",
-   "time": null,
-   "title": "Bergen Green",
-   "note": "Housing Preservation and Development",
-   "strand": "hearings",
-   "source": "Housing Preservation and Development",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-23",
-   "time": null,
-   "title": "MEC B Center",
-   "note": "Housing Preservation and Development",
-   "strand": "hearings",
-   "source": "Housing Preservation and Development",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-11-24",
    "time": null,
