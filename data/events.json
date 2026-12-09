@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08T21:37:20.266Z",
+ "generated": "2026-12-09T06:17:43.608Z",
  "window": {
-  "start": "2026-11-24",
-  "end": "2028-01-12"
+  "start": "2026-11-25",
+  "end": "2028-01-13"
  },
  "corpusSize": 282,
  "sources": [
@@ -17,7 +17,7 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 2,
-   "ms": 8,
+   "ms": 6,
    "note": null
   },
   {
@@ -30,37 +30,24 @@
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 327,
+   "ms": 808,
    "note": "the Legislature is out of session"
   },
   {
    "name": "City Record",
    "ok": true,
-   "count": 52,
-   "ms": 2081,
+   "count": 51,
+   "ms": 4316,
    "note": null
   }
  ],
  "counts": {
-  "routine": 64,
+  "routine": 63,
   "marquee": 1,
   "notable": 22,
   "major": 10
  },
  "events": [
-  {
-   "date": "2026-11-24",
-   "time": null,
-   "title": "CECM-SAPO PROPOSED EXTENSION OF STREET FAIR MORATORIUM",
-   "note": "Office of the Mayor",
-   "strand": "hearings",
-   "source": "Office of the Mayor",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-11-25",
    "time": null,
