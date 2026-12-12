@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-11T11:42:35.694Z",
+ "generated": "2026-12-12T02:56:24.230Z",
  "window": {
-  "start": "2026-11-27",
-  "end": "2028-01-15"
+  "start": "2026-11-28",
+  "end": "2028-01-16"
  },
  "corpusSize": 282,
  "sources": [
@@ -16,8 +16,8 @@
   {
    "name": "Anniversaries",
    "ok": true,
-   "count": 2,
-   "ms": 6,
+   "count": 3,
+   "ms": 9,
    "note": null
   },
   {
@@ -30,20 +30,20 @@
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 329,
+   "ms": 514,
    "note": "the Legislature is out of session"
   },
   {
    "name": "City Record",
    "ok": true,
-   "count": 59,
-   "ms": 686,
+   "count": 64,
+   "ms": 1817,
    "note": null
   }
  ],
  "counts": {
-  "routine": 70,
-  "notable": 21,
+  "routine": 75,
+  "notable": 22,
   "major": 10
  },
  "events": [
@@ -667,6 +667,19 @@
    "tier": "routine"
   },
   {
+   "date": "2026-12-14",
+   "time": null,
+   "title": "NYC Workforce Development Board Executive Committee Meeting",
+   "note": "NYC Workforce Development Board · Address Not Listed In The Dropdown",
+   "strand": "hearings",
+   "source": "NYC Workforce Development Board",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
    "date": "2026-12-15",
    "time": null,
    "title": "Nunez monitor report on the 22nd monitoring period",
@@ -814,6 +827,19 @@
   {
    "date": "2026-12-17",
    "time": null,
+   "title": "December 17, 2026 Public Hearing",
+   "note": "Community Boards",
+   "strand": "hearings",
+   "source": "Community Boards",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-17",
+   "time": null,
    "title": "DINING OUT NYC PUBLIC HEARINGS",
    "note": "Transportation",
    "strand": "hearings",
@@ -948,6 +974,19 @@
    ],
    "approx": true,
    "live": false,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-31",
+   "time": null,
+   "title": "DINING OUT NYC PUBLIC HEARINGS",
+   "note": "Transportation",
+   "strand": "hearings",
+   "source": "Transportation",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
    "tier": "routine"
   },
   {
@@ -1117,6 +1156,21 @@
   {
    "date": "2027-01-11",
    "time": null,
+   "title": "Proposed Amendment of New York City Health Code Article 163 regarding Barber Shops.",
+   "note": "Health and Mental Hygiene",
+   "strand": "hearings",
+   "source": "Health and Mental Hygiene",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 28,
+   "why": [
+    "Health and Mental Hygiene sets policy the public feels directly"
+   ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-11",
+   "time": null,
    "title": "DCWP NOH License Application and Renewal",
    "note": "Consumer and Worker Protection",
    "strand": "hearings",
@@ -1141,6 +1195,21 @@
    ],
    "approx": false,
    "live": false,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-13",
+   "time": null,
+   "title": "Notice Of Public Hearing and Opportunity to Comment on Proposed Amendments to Articles 11 And 13 of the New York City Health Code Regarding Tuberculosis",
+   "note": "Health and Mental Hygiene",
+   "strand": "hearings",
+   "source": "Health and Mental Hygiene",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 28,
+   "why": [
+    "Health and Mental Hygiene sets policy the public feels directly"
+   ],
+   "live": true,
    "tier": "routine"
   },
   {
@@ -1509,6 +1578,24 @@
    "anniversaryYears": 130,
    "live": true,
    "tier": "major"
+  },
+  {
+   "date": "2028-01-16",
+   "time": null,
+   "title": "Benny Goodman brings swing to Carnegie Hall — 90th anniversary",
+   "note": "Benny Goodman's band played a sold-out Carnegie Hall concert, the first time a big band headlined the classical hall and a milestone in jazz's cultural acceptance.",
+   "strand": "anniversary",
+   "source": "New York, in Time",
+   "sourceUrl": "https://www.carnegiehall.org/About/History/Carnegie-Hall-Icons/Benny-Goodman",
+   "significance": 57,
+   "importance": 2,
+   "why": [
+    "90th anniversary"
+   ],
+   "historyYear": 1938,
+   "anniversaryYears": 90,
+   "live": true,
+   "tier": "notable"
   }
  ]
 }
