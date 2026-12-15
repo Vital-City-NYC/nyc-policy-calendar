@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14T09:46:21.490Z",
+ "generated": "2026-12-15T07:09:10.385Z",
  "window": {
-  "start": "2026-11-30",
-  "end": "2028-01-18"
+  "start": "2026-12-01",
+  "end": "2028-01-19"
  },
  "corpusSize": 282,
  "sources": [
@@ -10,14 +10,14 @@
    "name": "Curated",
    "ok": true,
    "count": 40,
-   "ms": 2,
+   "ms": 3,
    "note": null
   },
   {
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 6,
+   "ms": 8,
    "note": null
   },
   {
@@ -30,49 +30,23 @@
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 577,
+   "ms": 253,
    "note": "the Legislature is out of session"
   },
   {
    "name": "City Record",
    "ok": true,
-   "count": 64,
-   "ms": 634,
+   "count": 65,
+   "ms": 488,
    "note": null
   }
  ],
  "counts": {
-  "routine": 75,
+  "routine": 76,
   "notable": 22,
   "major": 10
  },
  "events": [
-  {
-   "date": "2026-11-30",
-   "time": null,
-   "title": "Bronx Borough President Public Hearing Notice \u001a C 240216 ZMX \u001a 4506 Park Avenue Rezoning",
-   "note": "Borough President - Bronx",
-   "strand": "hearings",
-   "source": "Borough President - Bronx",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-11-30",
-   "time": null,
-   "title": "Design Commission Special Meeting Agenda, Monday, November 30, 2026",
-   "note": "Public Design Commission · City Hall Park",
-   "strand": "hearings",
-   "source": "Public Design Commission",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-12-01",
    "time": null,
@@ -637,6 +611,36 @@
    "anniversaryYears": 80,
    "live": true,
    "tier": "major"
+  },
+  {
+   "date": "2026-12-14",
+   "time": null,
+   "title": "Advisory Report for November 2026",
+   "note": "Landmarks Preservation Commission",
+   "strand": "hearings",
+   "source": "Landmarks Preservation Commission",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 34,
+   "why": [
+    "Landmarks Preservation Commission sets policy the public feels directly"
+   ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-14",
+   "time": null,
+   "title": "Binding Report for November 2026",
+   "note": "Landmarks Preservation Commission",
+   "strand": "hearings",
+   "source": "Landmarks Preservation Commission",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 34,
+   "why": [
+    "Landmarks Preservation Commission sets policy the public feels directly"
+   ],
+   "live": true,
+   "tier": "routine"
   },
   {
    "date": "2026-12-14",
@@ -1209,6 +1213,19 @@
    "why": [
     "Health and Mental Hygiene sets policy the public feels directly"
    ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-13",
+   "time": null,
+   "title": "DCWP NOH Implementation of LL 34 of 2026",
+   "note": "Consumer and Worker Protection",
+   "strand": "hearings",
+   "source": "Consumer and Worker Protection",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
    "live": true,
    "tier": "routine"
   },
