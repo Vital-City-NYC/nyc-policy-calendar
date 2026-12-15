@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T07:09:10.385Z",
+ "generated": "2026-12-15T15:52:19.073Z",
  "window": {
   "start": "2026-12-01",
   "end": "2028-01-19"
@@ -10,39 +10,39 @@
    "name": "Curated",
    "ok": true,
    "count": 40,
-   "ms": 3,
+   "ms": 2,
    "note": null
   },
   {
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 8,
+   "ms": 7,
    "note": null
+  },
+  {
+   "name": "City Record",
+   "ok": true,
+   "count": 66,
+   "ms": 511,
+   "note": null
+  },
+  {
+   "name": "Albany",
+   "ok": true,
+   "count": 0,
+   "ms": 560,
+   "note": "the Legislature is out of session"
   },
   {
    "name": "City Council",
    "ok": false,
    "count": 0,
    "error": "Legistar 403"
-  },
-  {
-   "name": "Albany",
-   "ok": true,
-   "count": 0,
-   "ms": 253,
-   "note": "the Legislature is out of session"
-  },
-  {
-   "name": "City Record",
-   "ok": true,
-   "count": 65,
-   "ms": 488,
-   "note": null
   }
  ],
  "counts": {
-  "routine": 76,
+  "routine": 77,
   "notable": 22,
   "major": 10
  },
@@ -833,6 +833,19 @@
    "time": null,
    "title": "December 17, 2026 Public Hearing",
    "note": "Community Boards",
+   "strand": "hearings",
+   "source": "Community Boards",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2026-12-17",
+   "time": null,
+   "title": "DECEMBER 17, 2026 PUBLIC HEARING",
+   "note": "Community Boards · Address Not Listed In The Dropdown",
    "strand": "hearings",
    "source": "Community Boards",
    "sourceUrl": "https://a856-cityrecord.nyc.gov/",
