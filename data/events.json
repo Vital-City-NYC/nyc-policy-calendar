@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-15T15:52:19.073Z",
+ "generated": "2026-12-16T04:34:42.042Z",
  "window": {
-  "start": "2026-12-01",
-  "end": "2028-01-19"
+  "start": "2026-12-02",
+  "end": "2028-01-20"
  },
  "corpusSize": 282,
  "sources": [
   {
    "name": "Curated",
    "ok": true,
-   "count": 40,
+   "count": 38,
    "ms": 2,
    "note": null
   },
@@ -17,109 +17,36 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 7,
+   "ms": 5,
    "note": null
-  },
-  {
-   "name": "City Record",
-   "ok": true,
-   "count": 66,
-   "ms": 511,
-   "note": null
-  },
-  {
-   "name": "Albany",
-   "ok": true,
-   "count": 0,
-   "ms": 560,
-   "note": "the Legislature is out of session"
   },
   {
    "name": "City Council",
    "ok": false,
    "count": 0,
    "error": "Legistar 403"
+  },
+  {
+   "name": "Albany",
+   "ok": true,
+   "count": 0,
+   "ms": 142,
+   "note": "the Legislature is out of session"
+  },
+  {
+   "name": "City Record",
+   "ok": true,
+   "count": 63,
+   "ms": 379,
+   "note": null
   }
  ],
  "counts": {
-  "routine": 77,
+  "routine": 72,
   "notable": 22,
   "major": 10
  },
  "events": [
-  {
-   "date": "2026-12-01",
-   "time": null,
-   "title": "New York, 1860, by Joshua K. Leon",
-   "note": "A month-by-month portrait of the city from John Brown's raid to Fort Sumter. Publisher gives the month only. (Columbia)",
-   "strand": "books",
-   "source": "Curated",
-   "sourceUrl": "https://cup.columbia.edu/book/new-york-1860/9780231559805/",
-   "significance": 40,
-   "why": [
-    "editorially judged"
-   ],
-   "approx": true,
-   "live": false,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-01",
-   "time": null,
-   "title": "Notable New Yorkers of Harlem, by Jim Mackin",
-   "note": "A biographical reference on more than 800 Harlem residents from the Dutch era to now, with addresses for walking tours. (Fordham)",
-   "strand": "books",
-   "source": "Curated",
-   "sourceUrl": "https://fordhampress.com/notable-new-yorkers-of-harlem-pb-9781531514495.html",
-   "significance": 36,
-   "why": [
-    "editorially judged"
-   ],
-   "approx": false,
-   "live": false,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-01",
-   "time": null,
-   "title": "December 1, 2026, Public Hearing Agenda CR",
-   "note": "Landmarks Preservation Commission · 253 Broadway",
-   "strand": "hearings",
-   "source": "Landmarks Preservation Commission",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 34,
-   "why": [
-    "Landmarks Preservation Commission sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-01",
-   "time": null,
-   "title": "Bronx Borough President Public Hearing Notice \u001a ELURP Application: HPD 260002 PPX \u001a The Stemma (HPD ELURP)",
-   "note": "Borough President - Bronx",
-   "strand": "hearings",
-   "source": "Borough President - Bronx",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-01",
-   "time": null,
-   "title": "Bronx Borough President Public Hearing Notice \u001a ELURP Application: HPD 270002 PPX \u001a 1605 Nelson Avenue (HPD ELURP)",
-   "note": "Borough President - Bronx",
-   "strand": "hearings",
-   "source": "Borough President - Bronx",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-12-02",
    "time": null,
