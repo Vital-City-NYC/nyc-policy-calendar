@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T19:42:19.583Z",
+ "generated": "2026-12-17T01:59:23.685Z",
  "window": {
-  "start": "2026-12-02",
-  "end": "2028-01-20"
+  "start": "2026-12-03",
+  "end": "2028-01-21"
  },
  "corpusSize": 282,
  "sources": [
@@ -10,14 +10,14 @@
    "name": "Curated",
    "ok": true,
    "count": 38,
-   "ms": 2,
+   "ms": 1,
    "note": null
   },
   {
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 8,
+   "ms": 4,
    "note": null
   },
   {
@@ -29,93 +29,24 @@
   {
    "name": "City Record",
    "ok": true,
-   "count": 63,
-   "ms": 240,
+   "count": 58,
+   "ms": 461,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 266,
+   "ms": 561,
    "note": "the Legislature is out of session"
   }
  ],
  "counts": {
-  "routine": 72,
+  "routine": 67,
   "notable": 22,
   "major": 10
  },
  "events": [
-  {
-   "date": "2026-12-02",
-   "time": null,
-   "title": "City Environmental Quality Review Fee Update Rulemaking",
-   "note": "City Planning Commission · 120 Broadway",
-   "strand": "hearings",
-   "source": "City Planning Commission",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 38,
-   "why": [
-    "City Planning Commission sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-02",
-   "time": null,
-   "title": "City Planning Commission Public Hearing Ad",
-   "note": "City Planning Commission · 120 Broadway",
-   "strand": "hearings",
-   "source": "City Planning Commission",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 38,
-   "why": [
-    "City Planning Commission sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-02",
-   "time": null,
-   "title": "BERS EXECUTIVE COMMITTEE MEETING",
-   "note": "Board of Education Retirement System · 55 Water Street",
-   "strand": "hearings",
-   "source": "Board of Education Retirement System",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-02",
-   "time": null,
-   "title": "BRIDGE STREET",
-   "note": "Supreme Court · 851 Grand Concourse",
-   "strand": "hearings",
-   "source": "Supreme Court",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-02",
-   "time": null,
-   "title": "City of New York Deferred Compensation Plan Board Meeting",
-   "note": "Office of Labor Relations",
-   "strand": "hearings",
-   "source": "Office of Labor Relations",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-12-03",
    "time": null,
