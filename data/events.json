@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T01:59:23.685Z",
+ "generated": "2026-12-17T16:08:22.565Z",
  "window": {
   "start": "2026-12-03",
   "end": "2028-01-21"
@@ -10,14 +10,21 @@
    "name": "Curated",
    "ok": true,
    "count": 38,
-   "ms": 1,
+   "ms": 2,
    "note": null
   },
   {
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 4,
+   "ms": 6,
+   "note": null
+  },
+  {
+   "name": "City Record",
+   "ok": true,
+   "count": 58,
+   "ms": 514,
    "note": null
   },
   {
@@ -27,17 +34,10 @@
    "error": "Legistar 403"
   },
   {
-   "name": "City Record",
-   "ok": true,
-   "count": 58,
-   "ms": 461,
-   "note": null
-  },
-  {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 561,
+   "ms": 617,
    "note": "the Legislature is out of session"
   }
  ],
