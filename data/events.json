@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T16:08:22.565Z",
+ "generated": "2026-12-18T01:06:12.253Z",
  "window": {
-  "start": "2026-12-03",
-  "end": "2028-01-21"
+  "start": "2026-12-04",
+  "end": "2028-01-22"
  },
  "corpusSize": 282,
  "sources": [
@@ -17,14 +17,7 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 6,
-   "note": null
-  },
-  {
-   "name": "City Record",
-   "ok": true,
-   "count": 58,
-   "ms": 514,
+   "ms": 7,
    "note": null
   },
   {
@@ -37,98 +30,23 @@
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 617,
+   "ms": 560,
    "note": "the Legislature is out of session"
+  },
+  {
+   "name": "City Record",
+   "ok": true,
+   "count": 52,
+   "ms": 620,
+   "note": null
   }
  ],
  "counts": {
-  "routine": 67,
+  "routine": 61,
   "notable": 22,
   "major": 10
  },
  "events": [
-  {
-   "date": "2026-12-03",
-   "time": null,
-   "title": "NYCHA Audit and Finance Committee Meeting.",
-   "note": "Housing Authority",
-   "strand": "hearings",
-   "source": "Housing Authority",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 34,
-   "why": [
-    "Housing Authority sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-03",
-   "time": null,
-   "title": "NYC BOARD OF HEALTH MEETING ANNOUNCEMENT",
-   "note": "Health and Mental Hygiene · 42-09 28th Street",
-   "strand": "hearings",
-   "source": "Health and Mental Hygiene",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 28,
-   "why": [
-    "Health and Mental Hygiene sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-03",
-   "time": null,
-   "title": "Conflict of Interest Board, NYS Civil Service Commission Proposal",
-   "note": "Citywide Administrative Services",
-   "strand": "hearings",
-   "source": "Citywide Administrative Services",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-03",
-   "time": null,
-   "title": "DINING OUT NYC PUBLIC HEARINGS",
-   "note": "Transportation",
-   "strand": "hearings",
-   "source": "Transportation",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-03",
-   "time": null,
-   "title": "New York City Environmental Control Board Meeting December 3, 2026",
-   "note": "Environmental Control Board · 100 Church Street",
-   "strand": "hearings",
-   "source": "Environmental Control Board",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-03",
-   "time": null,
-   "title": "Queens Borough President's Land Use Public Hearing",
-   "note": "Borough President - Queens · 120-55 Queens Boulevard",
-   "strand": "hearings",
-   "source": "Borough President - Queens",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-12-04",
    "time": null,
