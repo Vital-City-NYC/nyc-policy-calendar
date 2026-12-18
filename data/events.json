@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T01:06:12.253Z",
+ "generated": "2026-12-18T15:58:15.754Z",
  "window": {
   "start": "2026-12-04",
   "end": "2028-01-22"
@@ -17,7 +17,7 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 7,
+   "ms": 5,
    "note": null
   },
   {
@@ -27,22 +27,22 @@
    "error": "Legistar 403"
   },
   {
+   "name": "City Record",
+   "ok": true,
+   "count": 55,
+   "ms": 343,
+   "note": null
+  },
+  {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 560,
+   "ms": 420,
    "note": "the Legislature is out of session"
-  },
-  {
-   "name": "City Record",
-   "ok": true,
-   "count": 52,
-   "ms": 620,
-   "note": null
   }
  ],
  "counts": {
-  "routine": 61,
+  "routine": 64,
   "notable": 22,
   "major": 10
  },
@@ -934,6 +934,19 @@
    "tier": "notable"
   },
   {
+   "date": "2027-01-07",
+   "time": null,
+   "title": "DINING OUT NYC PUBLIC HEARINGS",
+   "note": "Transportation",
+   "strand": "hearings",
+   "source": "Transportation",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
    "date": "2027-01-08",
    "time": null,
    "title": "DCWP NOH Disclosures of Digitally Altered Listings for Rental Property",
@@ -943,6 +956,21 @@
    "sourceUrl": "https://a856-cityrecord.nyc.gov/",
    "significance": 20,
    "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-11",
+   "time": null,
+   "title": "NYC Board of Standards and Appeals Public Hearing Notice",
+   "note": "Board of Standards and Appeals · 22 Reade Street",
+   "strand": "hearings",
+   "source": "Board of Standards and Appeals",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 30,
+   "why": [
+    "Board of Standards and Appeals sets policy the public feels directly"
+   ],
    "live": true,
    "tier": "routine"
   },
@@ -1081,6 +1109,19 @@
    "approx": false,
    "live": false,
    "tier": "notable"
+  },
+  {
+   "date": "2027-01-20",
+   "time": null,
+   "title": "Proposed Amendments to J-51 R Program Rules",
+   "note": "Housing Preservation and Development",
+   "strand": "hearings",
+   "source": "Housing Preservation and Development",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
   },
   {
    "date": "2027-01-30",
