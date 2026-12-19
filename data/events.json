@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18T15:58:15.754Z",
+ "generated": "2026-12-19T00:58:09.921Z",
  "window": {
-  "start": "2026-12-04",
-  "end": "2028-01-22"
+  "start": "2026-12-05",
+  "end": "2028-01-23"
  },
  "corpusSize": 282,
  "sources": [
@@ -17,7 +17,7 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 5,
+   "ms": 7,
    "note": null
   },
   {
@@ -29,37 +29,24 @@
   {
    "name": "City Record",
    "ok": true,
-   "count": 55,
-   "ms": 343,
+   "count": 54,
+   "ms": 406,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 420,
+   "ms": 605,
    "note": "the Legislature is out of session"
   }
  ],
  "counts": {
-  "routine": 64,
+  "routine": 63,
   "notable": 22,
   "major": 10
  },
  "events": [
-  {
-   "date": "2026-12-04",
-   "time": null,
-   "title": "Department of Citywide Administrative Services (868) - Urban Fellows",
-   "note": "Citywide Administrative Services",
-   "strand": "hearings",
-   "source": "Citywide Administrative Services",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-12-07",
    "time": null,
