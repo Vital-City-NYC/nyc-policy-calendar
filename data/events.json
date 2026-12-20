@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T05:42:25.264Z",
+ "generated": "2026-12-20T15:28:02.281Z",
  "window": {
   "start": "2026-12-06",
   "end": "2028-01-24"
@@ -30,14 +30,14 @@
    "name": "City Record",
    "ok": true,
    "count": 54,
-   "ms": 315,
+   "ms": 313,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 386,
+   "ms": 493,
    "note": "the Legislature is out of session"
   }
  ],
