@@ -36,6 +36,24 @@ const horizonISO = iso(addDays(TODAY, HORIZON_DAYS));
 // Keep a short tail of the recent past so the page can show "this week" in full.
 const startISO = iso(addDays(TODAY, -14));
 
+// The city's data portal sometimes answers 503 for a few seconds. Try again on
+// server errors, 429s and dropped connections; the last answer is returned (or
+// thrown) as is, so a source that stays down still counts as failed.
+async function fetchWithRetry(url, opts, waits = [5000, 15000, 30000]) {
+  for (let i = 0; ; i++) {
+    const last = i === waits.length;
+    try {
+      const res = await fetch(url, opts);
+      if (last || (res.status < 500 && res.status !== 429)) return res;
+      console.warn(`  ! ${new URL(url).host} answered ${res.status}; trying again in ${waits[i] / 1000}s`);
+    } catch (err) {
+      if (last) throw err;
+      console.warn(`  ! ${new URL(url).host}: ${err.message}; trying again in ${waits[i] / 1000}s`);
+    }
+    await new Promise(r => setTimeout(r, waits[i]));
+  }
+}
+
 function iso(d) { return d.toISOString().slice(0, 10); }
 function addDays(d, n) { const x = new Date(d); x.setDate(x.getDate() + n); return x; }
 
@@ -194,7 +212,7 @@ async function fetchCityRecord() {
   const headers = { Accept: 'application/json' };
   if (SOCRATA_TOKEN) headers['X-App-Token'] = SOCRATA_TOKEN;
 
-  const res = await fetch(url, { headers });
+  const res = await fetchWithRetry(url, { headers });
   if (!res.ok) throw new Error(`City Record ${res.status}`);
   const rows = await res.json();
 
