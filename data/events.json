@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T00:51:09.443Z",
+ "generated": "2026-12-21T19:35:11.691Z",
  "window": {
   "start": "2026-12-07",
   "end": "2028-01-25"
@@ -10,7 +10,7 @@
    "name": "Curated",
    "ok": true,
    "count": 38,
-   "ms": 2,
+   "ms": 3,
    "note": null
   },
   {
@@ -21,28 +21,28 @@
    "note": null
   },
   {
-   "name": "City Record",
-   "ok": true,
-   "count": 54,
-   "ms": 293,
-   "note": null
+   "name": "City Council",
+   "ok": false,
+   "count": 0,
+   "error": "Legistar 403"
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 342,
+   "ms": 335,
    "note": "the Legislature is out of session"
   },
   {
-   "name": "City Council",
-   "ok": false,
-   "count": 0,
-   "error": "Legistar 403"
+   "name": "City Record",
+   "ok": true,
+   "count": 58,
+   "ms": 421,
+   "note": null
   }
  ],
  "counts": {
-  "routine": 63,
+  "routine": 67,
   "notable": 22,
   "major": 10
  },
@@ -881,6 +881,21 @@
   {
    "date": "2027-01-05",
    "time": null,
+   "title": "January 5, 2027, Public Hearing Agenda",
+   "note": "Landmarks Preservation Commission · 253 Broadway",
+   "strand": "hearings",
+   "source": "Landmarks Preservation Commission",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 34,
+   "why": [
+    "Landmarks Preservation Commission sets policy the public feels directly"
+   ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-05",
+   "time": null,
    "title": "DSNY Proposed Rule Relating to Commercial Organics",
    "note": "Sanitation",
    "strand": "hearings",
@@ -919,6 +934,36 @@
    "approx": true,
    "live": false,
    "tier": "notable"
+  },
+  {
+   "date": "2027-01-06",
+   "time": null,
+   "title": "City Planning Commission Public Hearing Ad",
+   "note": "City Planning Commission · 120 Broadway",
+   "strand": "hearings",
+   "source": "City Planning Commission",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 38,
+   "why": [
+    "City Planning Commission sets policy the public feels directly"
+   ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-06",
+   "time": null,
+   "title": "New York City Independent Budget Office Advisory Committtee Meeting",
+   "note": "Independent Budget Office",
+   "strand": "hearings",
+   "source": "Independent Budget Office",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 28,
+   "why": [
+    "subject matter of broad public interest"
+   ],
+   "live": true,
+   "tier": "routine"
   },
   {
    "date": "2027-01-07",
@@ -1101,6 +1146,19 @@
    "date": "2027-01-20",
    "time": null,
    "title": "Proposed Amendments to J-51 R Program Rules",
+   "note": "Housing Preservation and Development",
+   "strand": "hearings",
+   "source": "Housing Preservation and Development",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-27",
+   "time": null,
+   "title": "511 West 171st Street",
    "note": "Housing Preservation and Development",
    "strand": "hearings",
    "source": "Housing Preservation and Development",
