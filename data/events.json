@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T15:28:02.281Z",
+ "generated": "2026-12-21T00:51:09.443Z",
  "window": {
-  "start": "2026-12-06",
-  "end": "2028-01-24"
+  "start": "2026-12-07",
+  "end": "2028-01-25"
  },
  "corpusSize": 282,
  "sources": [
@@ -17,28 +17,28 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 6,
+   "ms": 7,
    "note": null
-  },
-  {
-   "name": "City Council",
-   "ok": false,
-   "count": 0,
-   "error": "Legistar 403"
   },
   {
    "name": "City Record",
    "ok": true,
    "count": 54,
-   "ms": 313,
+   "ms": 293,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 493,
+   "ms": 342,
    "note": "the Legislature is out of session"
+  },
+  {
+   "name": "City Council",
+   "ok": false,
+   "count": 0,
+   "error": "Legistar 403"
   }
  ],
  "counts": {
