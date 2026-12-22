@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T02:57:24.613Z",
+ "generated": "2026-12-22T17:17:51.535Z",
  "window": {
   "start": "2026-12-08",
   "end": "2028-01-26"
@@ -17,7 +17,7 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 6,
+   "ms": 4,
    "note": null
   },
   {
@@ -29,21 +29,21 @@
   {
    "name": "City Record",
    "ok": true,
-   "count": 55,
-   "ms": 590,
+   "count": 56,
+   "ms": 523,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 607,
+   "ms": 620,
    "note": "the Legislature is out of session"
   }
  ],
  "counts": {
   "notable": 22,
-  "routine": 64,
+  "routine": 65,
   "major": 10
  },
  "events": [
@@ -1033,6 +1033,19 @@
    "note": "Consumer and Worker Protection",
    "strand": "hearings",
    "source": "Consumer and Worker Protection",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-14",
+   "time": null,
+   "title": "HWQ1196 - 112th Avenue / Public Hearing",
+   "note": "Design and Construction",
+   "strand": "hearings",
+   "source": "Design and Construction",
    "sourceUrl": "https://a856-cityrecord.nyc.gov/",
    "significance": 20,
    "why": [],
