@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T19:35:11.691Z",
+ "generated": "2026-12-22T02:57:24.613Z",
  "window": {
-  "start": "2026-12-07",
-  "end": "2028-01-25"
+  "start": "2026-12-08",
+  "end": "2028-01-26"
  },
  "corpusSize": 282,
  "sources": [
@@ -10,14 +10,14 @@
    "name": "Curated",
    "ok": true,
    "count": 38,
-   "ms": 3,
+   "ms": 2,
    "note": null
   },
   {
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 7,
+   "ms": 6,
    "note": null
   },
   {
@@ -27,65 +27,26 @@
    "error": "Legistar 403"
   },
   {
+   "name": "City Record",
+   "ok": true,
+   "count": 55,
+   "ms": 590,
+   "note": null
+  },
+  {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 335,
+   "ms": 607,
    "note": "the Legislature is out of session"
-  },
-  {
-   "name": "City Record",
-   "ok": true,
-   "count": 58,
-   "ms": 421,
-   "note": null
   }
  ],
  "counts": {
-  "routine": 67,
   "notable": 22,
+  "routine": 64,
   "major": 10
  },
  "events": [
-  {
-   "date": "2026-12-07",
-   "time": null,
-   "title": "A notice of a FCRC hearing on a proposed coordinated street furniture franchise agreement between the City of New York and JCDecaux Street Furniture New York, LLC.",
-   "note": "Transportation · 255 Greenwich Street",
-   "strand": "hearings",
-   "source": "Transportation",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-07",
-   "time": null,
-   "title": "Bronx Borough President Public Hearing Notice \u001a C 270008 ZMX \u001a 1701 Boone Avenue Rezoning",
-   "note": "Borough President - Bronx",
-   "strand": "hearings",
-   "source": "Borough President - Bronx",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-07",
-   "time": null,
-   "title": "NOTICE OF A FRANCHISE AND CONCESSION REVIEW COMMITTEE (\u001aFCRC\u001a) PUBLIC HEARING",
-   "note": "Information Technology and Telecommunications · 255 Greenwich Street",
-   "strand": "hearings",
-   "source": "Information Technology and Telecommunications",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-12-08",
    "time": null,
