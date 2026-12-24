@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23T16:55:20.857Z",
+ "generated": "2026-12-24T02:06:19.846Z",
  "window": {
-  "start": "2026-12-09",
-  "end": "2028-01-27"
+  "start": "2026-12-10",
+  "end": "2028-01-28"
  },
  "corpusSize": 282,
  "sources": [
@@ -17,7 +17,7 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 5,
+   "ms": 6,
    "note": null
   },
   {
@@ -29,117 +29,24 @@
   {
    "name": "City Record",
    "ok": true,
-   "count": 53,
-   "ms": 658,
+   "count": 46,
+   "ms": 441,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 750,
+   "ms": 703,
    "note": "the Legislature is out of session"
   }
  ],
  "counts": {
-  "routine": 62,
   "notable": 21,
+  "routine": 55,
   "major": 10
  },
  "events": [
-  {
-   "date": "2026-12-09",
-   "time": null,
-   "title": "Brooklyn Borough President ULURP Hearing",
-   "note": "Borough President - Brooklyn · 209 Joralemon Street",
-   "strand": "hearings",
-   "source": "Borough President - Brooklyn",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 28,
-   "why": [
-    "subject matter of broad public interest"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-09",
-   "time": null,
-   "title": "DECEMBER 9, 2026 PUBLIC HEARING",
-   "note": "Community Boards",
-   "strand": "hearings",
-   "source": "Community Boards",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-09",
-   "time": null,
-   "title": "FCRC DECEMBER PUBLIC MEETING",
-   "note": "Franchise and Concession Review Committee · 255 Greenwich Street",
-   "strand": "hearings",
-   "source": "Franchise and Concession Review Committee",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-09",
-   "time": null,
-   "title": "NYC Civic Engagement Commission Public Meeting",
-   "note": "Civic Engagement Commission · Address Not Listed In The Dropdown",
-   "strand": "hearings",
-   "source": "Civic Engagement Commission",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-09",
-   "time": null,
-   "title": "NYC Workforce Development Board Quarterly Meeting",
-   "note": "NYC Workforce Development Board · 1 Liberty Plaza",
-   "strand": "hearings",
-   "source": "NYC Workforce Development Board",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-09",
-   "time": null,
-   "title": "Spring Creek Phase 5 B",
-   "note": "Housing Preservation and Development",
-   "strand": "hearings",
-   "source": "Housing Preservation and Development",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-09",
-   "time": null,
-   "title": "Spring Creek Phase 5A",
-   "note": "Housing Preservation and Development",
-   "strand": "hearings",
-   "source": "Housing Preservation and Development",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-12-10",
    "time": null,
