@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T02:06:19.846Z",
+ "generated": "2026-12-24T16:54:14.746Z",
  "window": {
   "start": "2026-12-10",
   "end": "2028-01-28"
@@ -10,14 +10,21 @@
    "name": "Curated",
    "ok": true,
    "count": 37,
-   "ms": 2,
+   "ms": 3,
    "note": null
   },
   {
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 6,
+   "ms": 9,
+   "note": null
+  },
+  {
+   "name": "City Record",
+   "ok": true,
+   "count": 50,
+   "ms": 245,
    "note": null
   },
   {
@@ -27,23 +34,16 @@
    "error": "Legistar 403"
   },
   {
-   "name": "City Record",
-   "ok": true,
-   "count": 46,
-   "ms": 441,
-   "note": null
-  },
-  {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 703,
+   "ms": 291,
    "note": "the Legislature is out of session"
   }
  ],
  "counts": {
   "notable": 21,
-  "routine": 55,
+  "routine": 59,
   "major": 10
  },
  "events": [
@@ -722,6 +722,19 @@
   {
    "date": "2027-01-05",
    "time": null,
+   "title": "Mayoral Public Hearing",
+   "note": "Office of the Mayor",
+   "strand": "hearings",
+   "source": "Office of the Mayor",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-05",
+   "time": null,
    "title": "Proposed Rule - Establishment of Temporary Residence Program for Eligible Basement or Cellar Residences",
    "note": "Buildings",
    "strand": "hearings",
@@ -892,6 +905,32 @@
    "tier": "routine"
   },
   {
+   "date": "2027-01-13",
+   "time": null,
+   "title": "FCRC JANUARY PUBLIC MEETING",
+   "note": "Franchise and Concession Review Committee · 255 Greenwich Street",
+   "strand": "hearings",
+   "source": "Franchise and Concession Review Committee",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-14",
+   "time": null,
+   "title": "DINING OUT NYC PUBLIC HEARINGS",
+   "note": "Transportation",
+   "strand": "hearings",
+   "source": "Transportation",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
    "date": "2027-01-14",
    "time": null,
    "title": "HWQ1196 - 112th Avenue / Public Hearing",
@@ -972,6 +1011,19 @@
    "date": "2027-01-20",
    "time": null,
    "title": "Proposed Amendments to J-51 R Program Rules",
+   "note": "Housing Preservation and Development",
+   "strand": "hearings",
+   "source": "Housing Preservation and Development",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-27",
+   "time": null,
+   "title": "511 West 171st Street",
    "note": "Housing Preservation and Development",
    "strand": "hearings",
    "source": "Housing Preservation and Development",
