@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T01:51:33.163Z",
+ "generated": "2026-12-28T20:25:38.300Z",
  "window": {
   "start": "2026-12-14",
   "end": "2028-02-01"
@@ -21,29 +21,29 @@
    "note": null
   },
   {
+   "name": "City Record",
+   "ok": true,
+   "count": 44,
+   "ms": 426,
+   "note": null
+  },
+  {
    "name": "City Council",
    "ok": false,
    "count": 0,
    "error": "Legistar 403"
   },
   {
-   "name": "City Record",
-   "ok": true,
-   "count": 43,
-   "ms": 402,
-   "note": null
-  },
-  {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 719,
+   "ms": 1903,
    "note": "the Legislature is out of session"
   }
  ],
  "counts": {
   "major": 9,
-  "routine": 52,
+  "routine": 53,
   "notable": 20
  },
  "events": [
@@ -917,6 +917,19 @@
    "note": "Housing Preservation and Development",
    "strand": "hearings",
    "source": "Housing Preservation and Development",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-27",
+   "time": null,
+   "title": "Notice of Public Hearing and Opportunity to Comment on Proposed Rules",
+   "note": "Citywide Administrative Services · 125 Worth Street",
+   "strand": "hearings",
+   "source": "Citywide Administrative Services",
    "sourceUrl": "https://a856-cityrecord.nyc.gov/",
    "significance": 20,
    "why": [],
