@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T04:05:05.022Z",
+ "generated": "2026-12-29T17:36:38.835Z",
  "window": {
   "start": "2026-12-15",
   "end": "2028-02-02"
@@ -17,7 +17,7 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 8,
+   "ms": 7,
    "note": null
   },
   {
@@ -29,20 +29,21 @@
   {
    "name": "City Record",
    "ok": true,
-   "count": 39,
-   "ms": 121,
+   "count": 41,
+   "ms": 541,
    "note": null
   },
   {
    "name": "Albany",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "fetch failed"
+   "ms": 1240,
+   "note": "the Legislature is out of session"
   }
  ],
  "counts": {
   "notable": 20,
-  "routine": 48,
+  "routine": 50,
   "major": 9
  },
  "events": [
@@ -644,6 +645,36 @@
    "sourceUrl": "https://a856-cityrecord.nyc.gov/",
    "significance": 20,
    "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-12",
+   "time": null,
+   "title": "JANUARY 12, 2027 PUBLIC HEARING AGENDA",
+   "note": "Landmarks Preservation Commission · 253 Broadway",
+   "strand": "hearings",
+   "source": "Landmarks Preservation Commission",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 34,
+   "why": [
+    "Landmarks Preservation Commission sets policy the public feels directly"
+   ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-12",
+   "time": null,
+   "title": "JANUARY 12, 2027 PUBLIC HEARING AGENDA",
+   "note": "Landmarks Preservation Commission · 253 Broadway",
+   "strand": "hearings",
+   "source": "Landmarks Preservation Commission",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 34,
+   "why": [
+    "Landmarks Preservation Commission sets policy the public feels directly"
+   ],
    "live": true,
    "tier": "routine"
   },
