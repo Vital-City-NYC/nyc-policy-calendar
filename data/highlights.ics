@@ -7,21 +7,8 @@ X-WR-CALNAME:The New York City calendar — highlights
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:20261214-UNchoosesNewYorkCityforitsheadquarters80@nyc-calendar
-DTSTAMP:20261228T202538Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:UN chooses New York City for its headquarters — 80th anniversary
-DESCRIPTION:The United Nations General Assembly voted to site its permane
- nt headquarters in Manhattan after John D. Rockefeller Jr. donated $8.5 
- million to buy the East River tract.\n\nhttps://www.un.org/en/about-us/h
- istory-of-the-un
-URL:https://www.un.org/en/about-us/history-of-the-un
-CATEGORIES:anniversary
-END:VEVENT
-BEGIN:VEVENT
 UID:20270101-Mamdanisfirstyearinoffice@nyc-calendar
-DTSTAMP:20261228T202538Z
+DTSTAMP:20261229T040505Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Mamdani's first year in office
@@ -31,7 +18,7 @@ CATEGORIES:cityhall
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-Preliminarybudgetforfiscal2028@nyc-calendar
-DTSTAMP:20261228T202538Z
+DTSTAMP:20261229T040505Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Preliminary budget for fiscal 2028
@@ -45,7 +32,7 @@ CATEGORIES:budget
 END:VEVENT
 BEGIN:VEVENT
 UID:20270201-Stateexecutivebudgetdue@nyc-calendar
-DTSTAMP:20261228T202538Z
+DTSTAMP:20261229T040505Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:State executive budget due
@@ -58,7 +45,7 @@ CATEGORIES:budget
 END:VEVENT
 BEGIN:VEVENT
 UID:20270401-Statebudgetdue@nyc-calendar
-DTSTAMP:20261228T202538Z
+DTSTAMP:20261229T040505Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:State budget due
@@ -71,7 +58,7 @@ CATEGORIES:power
 END:VEVENT
 BEGIN:VEVENT
 UID:20270501-Executivebudgetforfiscal2028@nyc-calendar
-DTSTAMP:20261228T202538Z
+DTSTAMP:20261229T040505Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Executive budget for fiscal 2028
@@ -84,7 +71,7 @@ CATEGORIES:budget
 END:VEVENT
 BEGIN:VEVENT
 UID:20270624-RentGuidelinesBoardfinalvote@nyc-calendar
-DTSTAMP:20261228T202538Z
+DTSTAMP:20261229T040505Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:Rent Guidelines Board final vote
@@ -97,7 +84,7 @@ CATEGORIES:housing
 END:VEVENT
 BEGIN:VEVENT
 UID:20270630-Fiscal2028budgetadoption@nyc-calendar
-DTSTAMP:20261228T202538Z
+DTSTAMP:20261229T040505Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Fiscal 2028 budget adoption
@@ -110,7 +97,7 @@ CATEGORIES:budget
 END:VEVENT
 BEGIN:VEVENT
 UID:20280101-FiveboroughsconsolidateintoGreaterNewYor@nyc-calendar
-DTSTAMP:20261228T202538Z
+DTSTAMP:20261229T040505Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:Five boroughs consolidate into Greater New York — 130th anniversa
@@ -119,6 +106,21 @@ DESCRIPTION:On New Year's Day 1898 Manhattan\, Brooklyn\, Queens\, the Br
  onx and Staten Island merged into a single city of more than three milli
  on people.\n\nhttps://en.wikipedia.org/wiki/City_of_Greater_New_York
 URL:https://en.wikipedia.org/wiki/City_of_Greater_New_York
+CATEGORIES:anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:20280202-NewAmsterdamgainsamunicipalgovernment375@nyc-calendar
+DTSTAMP:20261229T040505Z
+DTSTART;VALUE=DATE:20280202
+DTEND;VALUE=DATE:20280203
+SUMMARY:New Amsterdam gains a municipal government — 375th anniversary
+DESCRIPTION:On Feb. 2\, 1653\, New Amsterdam was granted a formal municip
+ al charter\, establishing a burgher government of a schout\, two burgoma
+ sters and five schepens. It was the founding of New York City's civic go
+ vernment.\n\nhttps://www.newnetherlandinstitute.org/history-and-heritage
+ /digital-exhibitions/a-tour-of-new-netherland/manhattan/new-amsterdam/
+URL:https://www.newnetherlandinstitute.org/history-and-heritage/digital-e
+ xhibitions/a-tour-of-new-netherland/manhattan/new-amsterdam/
 CATEGORIES:anniversary
 END:VEVENT
 END:VCALENDAR

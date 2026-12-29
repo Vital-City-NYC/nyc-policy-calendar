@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28T20:25:38.300Z",
+ "generated": "2026-12-29T04:05:05.022Z",
  "window": {
-  "start": "2026-12-14",
-  "end": "2028-02-01"
+  "start": "2026-12-15",
+  "end": "2028-02-02"
  },
  "corpusSize": 282,
  "sources": [
@@ -17,14 +17,7 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 6,
-   "note": null
-  },
-  {
-   "name": "City Record",
-   "ok": true,
-   "count": 44,
-   "ms": 426,
+   "ms": 8,
    "note": null
   },
   {
@@ -34,108 +27,25 @@
    "error": "Legistar 403"
   },
   {
-   "name": "Albany",
+   "name": "City Record",
    "ok": true,
+   "count": 39,
+   "ms": 121,
+   "note": null
+  },
+  {
+   "name": "Albany",
+   "ok": false,
    "count": 0,
-   "ms": 1903,
-   "note": "the Legislature is out of session"
+   "error": "fetch failed"
   }
  ],
  "counts": {
-  "major": 9,
-  "routine": 53,
-  "notable": 20
+  "notable": 20,
+  "routine": 48,
+  "major": 9
  },
  "events": [
-  {
-   "date": "2026-12-14",
-   "time": null,
-   "title": "UN chooses New York City for its headquarters — 80th anniversary",
-   "note": "The United Nations General Assembly voted to site its permanent headquarters in Manhattan after John D. Rockefeller Jr. donated $8.5 million to buy the East River tract.",
-   "strand": "anniversary",
-   "source": "New York, in Time",
-   "sourceUrl": "https://www.un.org/en/about-us/history-of-the-un",
-   "significance": 78,
-   "importance": 4,
-   "why": [
-    "80th anniversary"
-   ],
-   "historyYear": 1946,
-   "anniversaryYears": 80,
-   "live": true,
-   "tier": "major"
-  },
-  {
-   "date": "2026-12-14",
-   "time": null,
-   "title": "Advisory Report for November 2026",
-   "note": "Landmarks Preservation Commission",
-   "strand": "hearings",
-   "source": "Landmarks Preservation Commission",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 34,
-   "why": [
-    "Landmarks Preservation Commission sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-14",
-   "time": null,
-   "title": "Binding Report for November 2026",
-   "note": "Landmarks Preservation Commission",
-   "strand": "hearings",
-   "source": "Landmarks Preservation Commission",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 34,
-   "why": [
-    "Landmarks Preservation Commission sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-14",
-   "time": null,
-   "title": "Board of Standards and Appeals Public Hearing Notice",
-   "note": "Board of Standards and Appeals · 22 Reade Street",
-   "strand": "hearings",
-   "source": "Board of Standards and Appeals",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 30,
-   "why": [
-    "Board of Standards and Appeals sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-14",
-   "time": null,
-   "title": "Design Commission Meeting Agenda, Monday, December 14, 2026",
-   "note": "Public Design Commission · City Hall Park",
-   "strand": "hearings",
-   "source": "Public Design Commission",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-14",
-   "time": null,
-   "title": "NYC Workforce Development Board Executive Committee Meeting",
-   "note": "NYC Workforce Development Board · Address Not Listed In The Dropdown",
-   "strand": "hearings",
-   "source": "NYC Workforce Development Board",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-12-15",
    "time": null,
@@ -1256,6 +1166,24 @@
    "anniversaryYears": 90,
    "live": true,
    "tier": "notable"
+  },
+  {
+   "date": "2028-02-02",
+   "time": null,
+   "title": "New Amsterdam gains a municipal government — 375th anniversary",
+   "note": "On Feb. 2, 1653, New Amsterdam was granted a formal municipal charter, establishing a burgher government of a schout, two burgomasters and five schepens. It was the founding of New York City's civic government.",
+   "strand": "anniversary",
+   "source": "New York, in Time",
+   "sourceUrl": "https://www.newnetherlandinstitute.org/history-and-heritage/digital-exhibitions/a-tour-of-new-netherland/manhattan/new-amsterdam/",
+   "significance": 65,
+   "importance": 2,
+   "why": [
+    "375th anniversary"
+   ],
+   "historyYear": 1653,
+   "anniversaryYears": 375,
+   "live": true,
+   "tier": "major"
   }
  ]
 }
