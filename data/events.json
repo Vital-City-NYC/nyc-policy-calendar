@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T02:20:40.369Z",
+ "generated": "2026-12-30T17:21:57.141Z",
  "window": {
   "start": "2026-12-16",
   "end": "2028-02-03"
@@ -17,7 +17,7 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 6,
+   "ms": 7,
    "note": null
   },
   {
@@ -27,22 +27,22 @@
    "error": "Legistar 403"
   },
   {
-   "name": "City Record",
-   "ok": true,
-   "count": 38,
-   "ms": 627,
-   "note": null
-  },
-  {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 760,
+   "ms": 546,
    "note": "the Legislature is out of session"
+  },
+  {
+   "name": "City Record",
+   "ok": true,
+   "count": 40,
+   "ms": 770,
+   "note": null
   }
  ],
  "counts": {
-  "routine": 45,
+  "routine": 47,
   "notable": 19,
   "major": 9
  },
@@ -608,6 +608,21 @@
   {
    "date": "2027-01-13",
    "time": null,
+   "title": "Brooklyn Borough President ULURP Hearing",
+   "note": "Borough President - Brooklyn · 209 Joralemon Street",
+   "strand": "hearings",
+   "source": "Borough President - Brooklyn",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 28,
+   "why": [
+    "subject matter of broad public interest"
+   ],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-13",
+   "time": null,
    "title": "Notice Of Public Hearing and Opportunity to Comment on Proposed Amendments to Articles 11 And 13 of the New York City Health Code Regarding Tuberculosis",
    "note": "Health and Mental Hygiene",
    "strand": "hearings",
@@ -782,6 +797,19 @@
    "note": "Citywide Administrative Services · 125 Worth Street",
    "strand": "hearings",
    "source": "Citywide Administrative Services",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
+   "date": "2027-01-29",
+   "time": null,
+   "title": "DCWP NOH Proposed Amendment of Rules Relating to Locksmith Licenses",
+   "note": "Consumer and Worker Protection",
+   "strand": "hearings",
+   "source": "Consumer and Worker Protection",
    "sourceUrl": "https://a856-cityrecord.nyc.gov/",
    "significance": 20,
    "why": [],
