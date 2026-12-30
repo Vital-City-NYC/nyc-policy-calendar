@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-29T17:36:38.835Z",
+ "generated": "2026-12-30T02:20:40.369Z",
  "window": {
-  "start": "2026-12-15",
-  "end": "2028-02-02"
+  "start": "2026-12-16",
+  "end": "2028-02-03"
  },
  "corpusSize": 282,
  "sources": [
   {
    "name": "Curated",
    "ok": true,
-   "count": 35,
+   "count": 32,
    "ms": 2,
    "note": null
   },
@@ -17,7 +17,7 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 7,
+   "ms": 6,
    "note": null
   },
   {
@@ -29,113 +29,24 @@
   {
    "name": "City Record",
    "ok": true,
-   "count": 41,
-   "ms": 541,
+   "count": 38,
+   "ms": 627,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 1240,
+   "ms": 760,
    "note": "the Legislature is out of session"
   }
  ],
  "counts": {
-  "notable": 20,
-  "routine": 50,
+  "routine": 45,
+  "notable": 19,
   "major": 9
  },
  "events": [
-  {
-   "date": "2026-12-15",
-   "time": null,
-   "title": "Nunez monitor report on the 22nd monitoring period",
-   "note": "The monitor's December report, assessing compliance for the 22nd monitoring period. It effectively grades the administration's first year of jail management. Date approximate: the monitor has said December but has not fixed a day.",
-   "strand": "justice",
-   "source": "Curated",
-   "sourceUrl": "https://www.nyc.gov/site/doc/media/nunez-reports.page",
-   "significance": 60,
-   "why": [
-    "editorially judged"
-   ],
-   "approx": true,
-   "live": false,
-   "tier": "notable"
-  },
-  {
-   "date": "2026-12-15",
-   "time": null,
-   "title": "Metropolitan Transportation Authority board adopts the 2027 budget",
-   "note": "The final operating budget for the coming year.",
-   "strand": "budget",
-   "source": "Curated",
-   "sourceUrl": "https://www.mta.info/transparency/board-and-committee-meetings",
-   "significance": 44,
-   "why": [
-    "editorially judged"
-   ],
-   "approx": true,
-   "live": false,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-15",
-   "time": null,
-   "title": "December 15, 2026, Public Hearing Agenda",
-   "note": "Landmarks Preservation Commission · 253 Broadway",
-   "strand": "hearings",
-   "source": "Landmarks Preservation Commission",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 34,
-   "why": [
-    "Landmarks Preservation Commission sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-15",
-   "time": null,
-   "title": "The Accidental Gentrifier, by Terry Shook",
-   "note": "A veteran architect-planner on 50 years of revitalization projects that displaced the people they were meant to help. Date from a trade listing; the publisher gives December only. (BenBella)",
-   "strand": "books",
-   "source": "Curated",
-   "sourceUrl": "https://benbellabooks.com/shop/the-accidental-gentrifier/",
-   "significance": 34,
-   "why": [
-    "editorially judged"
-   ],
-   "approx": true,
-   "live": false,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-15",
-   "time": null,
-   "title": "CUNY Public Hearing",
-   "note": "City University",
-   "strand": "hearings",
-   "source": "City University",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-15",
-   "time": null,
-   "title": "December 15, 2026 Public Hearing",
-   "note": "Community Boards",
-   "strand": "hearings",
-   "source": "Community Boards",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-12-16",
    "time": null,
