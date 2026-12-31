@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T02:03:27.022Z",
+ "generated": "2026-12-31T17:34:52.659Z",
  "window": {
   "start": "2026-12-17",
   "end": "2028-02-04"
@@ -10,14 +10,14 @@
    "name": "Curated",
    "ok": true,
    "count": 32,
-   "ms": 2,
+   "ms": 3,
    "note": null
   },
   {
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 6,
+   "ms": 9,
    "note": null
   },
   {
@@ -27,22 +27,22 @@
    "error": "Legistar 403"
   },
   {
-   "name": "City Record",
-   "ok": true,
-   "count": 36,
-   "ms": 489,
-   "note": null
-  },
-  {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 747,
+   "ms": 236,
    "note": "the Legislature is out of session"
+  },
+  {
+   "name": "City Record",
+   "ok": true,
+   "count": 38,
+   "ms": 425,
+   "note": null
   }
  ],
  "counts": {
-  "routine": 43,
+  "routine": 45,
   "notable": 19,
   "major": 9
  },
@@ -448,6 +448,19 @@
    "tier": "routine"
   },
   {
+   "date": "2027-01-07",
+   "time": null,
+   "title": "Queens Borough President Land Use Public Hearing",
+   "note": "Borough President - Queens · 120-55 Queens Boulevard",
+   "strand": "hearings",
+   "source": "Borough President - Queens",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
+  },
+  {
    "date": "2027-01-08",
    "time": null,
    "title": "DCWP NOH Disclosures of Digitally Altered Listings for Rental Property",
@@ -791,6 +804,19 @@
    "approx": false,
    "live": false,
    "tier": "major"
+  },
+  {
+   "date": "2027-02-01",
+   "time": null,
+   "title": "Proposed Amendment of Rules Relating to Administration of Surcharge on Certain Non-Primary Residences",
+   "note": "Finance · Address Not Listed In The Dropdown",
+   "strand": "hearings",
+   "source": "Finance",
+   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
+   "significance": 20,
+   "why": [],
+   "live": true,
+   "tier": "routine"
   },
   {
    "date": "2027-02-02",
