@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-30T17:21:57.141Z",
+ "generated": "2026-12-31T02:03:27.022Z",
  "window": {
-  "start": "2026-12-16",
-  "end": "2028-02-03"
+  "start": "2026-12-17",
+  "end": "2028-02-04"
  },
  "corpusSize": 282,
  "sources": [
@@ -17,7 +17,7 @@
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 7,
+   "ms": 6,
    "note": null
   },
   {
@@ -27,82 +27,26 @@
    "error": "Legistar 403"
   },
   {
+   "name": "City Record",
+   "ok": true,
+   "count": 36,
+   "ms": 489,
+   "note": null
+  },
+  {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 546,
+   "ms": 747,
    "note": "the Legislature is out of session"
-  },
-  {
-   "name": "City Record",
-   "ok": true,
-   "count": 40,
-   "ms": 770,
-   "note": null
   }
  ],
  "counts": {
-  "routine": 47,
+  "routine": 43,
   "notable": 19,
   "major": 9
  },
  "events": [
-  {
-   "date": "2026-12-16",
-   "time": null,
-   "title": "City Planning Commission Public Hearing Ad",
-   "note": "City Planning Commission · 120 Broadway",
-   "strand": "hearings",
-   "source": "City Planning Commission",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 38,
-   "why": [
-    "City Planning Commission sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-16",
-   "time": null,
-   "title": "New York City Housing Authority Board Meeting",
-   "note": "Housing Authority",
-   "strand": "hearings",
-   "source": "Housing Authority",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 34,
-   "why": [
-    "Housing Authority sets policy the public feels directly"
-   ],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-16",
-   "time": null,
-   "title": "DECEMBER 16, 2026 MONTHLY BOARD MEETING",
-   "note": "Community Boards · 1097 Bergen Avenue",
-   "strand": "hearings",
-   "source": "Community Boards",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
-  {
-   "date": "2026-12-16",
-   "time": null,
-   "title": "NEW YORK CITY DEPARTMENT OF TRANSPORTATION",
-   "note": "Transportation · 55 Water Street",
-   "strand": "hearings",
-   "source": "Transportation",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-12-17",
    "time": null,
